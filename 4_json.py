@@ -52,7 +52,7 @@ class PlantDiagnosis(BaseModel):
         description="The single best matching service from the allowed 21 services."
     )
 
-my_photo = Image.open("test_images/test3.jpg")
+my_photo = Image.open("test_images/test2.jpg")
 my_photo.thumbnail((1024, 1024))
 
 prompt = """
@@ -93,7 +93,7 @@ if response is None:
     print("\nAll models are busy right now. Wait a minute and try again.")
 else:    
     result = response.parsed
-    print("\n--- Easy-to-use Python fields ---")
+    print("\n--- Report ---")
     print("Clear plant photo?:", result.is_plant_clear)
     print("Issue:", result.issue)
     print("Confidence:", result.confidence)
